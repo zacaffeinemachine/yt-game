@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28T13:44:58.514929+00:00",
+  "last_updated": "2026-11-29T13:51:41.564582+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -3787,6 +3787,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "mM00S6J5-ZU",
+          "title": "Gukesh D vs Javokhir Sindarov || FIDE World Championship 2026 || GAME 4",
+          "thumbnail": "https://i.ytimg.com/vi/mM00S6J5-ZU/mqdefault.jpg",
+          "published_at": "2026-11-28T18:10:23Z",
+          "url": "https://www.youtube.com/watch?v=mM00S6J5-ZU"
+        },
+        {
           "id": "uSphuFUulRg",
           "title": "Lotus Chess November Arena - lichess.org",
           "thumbnail": "https://i.ytimg.com/vi/uSphuFUulRg/mqdefault.jpg",
@@ -4128,13 +4135,6 @@
           "thumbnail": "https://i.ytimg.com/vi/ES3jo-f_uZw/mqdefault.jpg",
           "published_at": "2026-10-28T13:47:26Z",
           "url": "https://www.youtube.com/watch?v=ES3jo-f_uZw"
-        },
-        {
-          "id": "Mswx15A7WVs",
-          "title": "This is Chess We Love || Nihal Sarin vs Jorden van Foreest || European Club Cup 2026",
-          "thumbnail": "https://i.ytimg.com/vi/Mswx15A7WVs/mqdefault.jpg",
-          "published_at": "2026-10-27T15:56:30Z",
-          "url": "https://www.youtube.com/watch?v=Mswx15A7WVs"
         }
       ]
     },
@@ -4143,6 +4143,13 @@
       "name": "Mic the Vegan",
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k_eJ2sYoc86uTL0JmbV1e1Zf9Ax1LLe5gXb7yfCTALGJI=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "x7ra8GrZCQA",
+          "title": "Potato Health Science is Going Viral?!",
+          "thumbnail": "https://i.ytimg.com/vi/x7ra8GrZCQA/mqdefault.jpg",
+          "published_at": "2026-11-28T23:00:46Z",
+          "url": "https://www.youtube.com/watch?v=x7ra8GrZCQA"
+        },
         {
           "id": "-DHYT4YBVVY",
           "title": "Lithium for Dementia: We Have Overlooked Diet",
@@ -4485,13 +4492,6 @@
           "thumbnail": "https://i.ytimg.com/vi/rTWmj-sjpYA/mqdefault.jpg",
           "published_at": "2026-01-03T23:36:22Z",
           "url": "https://www.youtube.com/watch?v=rTWmj-sjpYA"
-        },
-        {
-          "id": "uXYMvNj7Twc",
-          "title": "High Fat Dairy Lowers Dementia Risk? Not So Fats",
-          "thumbnail": "https://i.ytimg.com/vi/uXYMvNj7Twc/mqdefault.jpg",
-          "published_at": "2025-12-27T21:36:43Z",
-          "url": "https://www.youtube.com/watch?v=uXYMvNj7Twc"
         }
       ]
     },
