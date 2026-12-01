@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30T16:20:55.085357+00:00",
+  "last_updated": "2026-12-01T23:17:13.894338+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -15,7 +15,7 @@
         },
         {
           "id": "qbsb9DpdZ6s",
-          "title": "This algorithm changed how I think about compression | Compression & Intelligence, part 3",
+          "title": "This algorithm changed how I think about compression | Compression is Intelligence, part 3",
           "thumbnail": "https://i.ytimg.com/vi/qbsb9DpdZ6s/mqdefault.jpg",
           "published_at": "2026-11-17T16:43:16Z",
           "url": "https://www.youtube.com/watch?v=qbsb9DpdZ6s"
@@ -36,14 +36,14 @@
         },
         {
           "id": "GlYgs6v2YfU",
-          "title": "Cross-entropy: Compression ratios as loss functions | Compression & Intelligence, part 2",
+          "title": "Cross-entropy: Compression ratios as loss functions | Compression is Intelligence, part 2",
           "thumbnail": "https://i.ytimg.com/vi/GlYgs6v2YfU/mqdefault.jpg",
           "published_at": "2026-07-16T11:56:04Z",
           "url": "https://www.youtube.com/watch?v=GlYgs6v2YfU"
         },
         {
           "id": "l6DKRf-fAAM",
-          "title": "How to invent entropy | Compression & Intelligence, part 1",
+          "title": "How to invent entropy | Compression is Intelligence, part 1",
           "thumbnail": "https://i.ytimg.com/vi/l6DKRf-fAAM/mqdefault.jpg",
           "published_at": "2026-06-07T11:49:51Z",
           "url": "https://www.youtube.com/watch?v=l6DKRf-fAAM"
@@ -1862,6 +1862,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nYFWjG64F27JNXiQXMCKYB0umXlsvIxNxkHzaBByxxeDk=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "HU1a4raE8JI",
+          "title": "Drinkable Deep Sea Water: 18 Months Later",
+          "thumbnail": "https://i.ytimg.com/vi/HU1a4raE8JI/mqdefault.jpg",
+          "published_at": "2026-12-01T13:16:48Z",
+          "url": "https://www.youtube.com/watch?v=HU1a4raE8JI"
+        },
+        {
           "id": "Fb0i_u02SC8",
           "title": "The Home Battery I\u2019d Buy Today",
           "thumbnail": "https://i.ytimg.com/vi/Fb0i_u02SC8/mqdefault.jpg",
@@ -2203,13 +2210,6 @@
           "thumbnail": "https://i.ytimg.com/vi/ZlCJcTq3Jk4/mqdefault.jpg",
           "published_at": "2025-10-07T12:16:50Z",
           "url": "https://www.youtube.com/watch?v=ZlCJcTq3Jk4"
-        },
-        {
-          "id": "M5toP7tRkNc",
-          "title": "Why Space Solar Might Finally Work (But Not How You Think)",
-          "thumbnail": "https://i.ytimg.com/vi/M5toP7tRkNc/mqdefault.jpg",
-          "published_at": "2025-09-30T12:16:55Z",
-          "url": "https://www.youtube.com/watch?v=M5toP7tRkNc"
         }
       ]
     },
@@ -2239,6 +2239,13 @@
       "name": "Green Dot Aviation",
       "thumbnail": "https://yt3.ggpht.com/UA49UqXeNmPQQpfO41F9aFiAzJjCQETaPHCGbJrjW4u9snhqGIQyskZPK99hrhk0Ur9AoMTFVw=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "o4ZJ_4yjx_A",
+          "title": "The plane WAS working just fine! | PIA 8303",
+          "thumbnail": "https://i.ytimg.com/vi/o4ZJ_4yjx_A/mqdefault.jpg",
+          "published_at": "2026-12-01T00:11:25Z",
+          "url": "https://www.youtube.com/watch?v=o4ZJ_4yjx_A"
+        },
         {
           "id": "M-riK_SEJBQ",
           "title": "A TINY mistake doomed this flight | Eastern 855",
@@ -2581,13 +2588,6 @@
           "thumbnail": "https://i.ytimg.com/vi/3SyIZdkHj6s/mqdefault.jpg",
           "published_at": "2023-04-07T21:00:59Z",
           "url": "https://www.youtube.com/watch?v=3SyIZdkHj6s"
-        },
-        {
-          "id": "gaRnDgvitR4",
-          "title": "19 SECONDS from Collision | Easyjet 6074",
-          "thumbnail": "https://i.ytimg.com/vi/gaRnDgvitR4/mqdefault.jpg",
-          "published_at": "2023-03-26T20:00:06Z",
-          "url": "https://www.youtube.com/watch?v=gaRnDgvitR4"
         }
       ]
     },
@@ -3430,6 +3430,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_n1Ribd7LwdP_qKtqWL3ZDfIgv9M1d6g78VwpHGXVR2Ir4=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "or7HNFrK3Lg",
+          "title": "Something Is Very Wrong Inside Neptune",
+          "thumbnail": "https://i.ytimg.com/vi/or7HNFrK3Lg/mqdefault.jpg",
+          "published_at": "2026-12-01T15:11:25Z",
+          "url": "https://www.youtube.com/watch?v=or7HNFrK3Lg"
+        },
+        {
           "id": "fEjvSbI_PT4",
           "title": "Dying Is Complicated",
           "thumbnail": "https://i.ytimg.com/vi/fEjvSbI_PT4/mqdefault.jpg",
@@ -3771,13 +3778,6 @@
           "thumbnail": "https://i.ytimg.com/vi/c1nYtX-NUsc/mqdefault.jpg",
           "published_at": "2024-10-08T13:59:36Z",
           "url": "https://www.youtube.com/watch?v=c1nYtX-NUsc"
-        },
-        {
-          "id": "VD6xJq8NguY",
-          "title": "There Is Life Hiding Inside Earth",
-          "thumbnail": "https://i.ytimg.com/vi/VD6xJq8NguY/mqdefault.jpg",
-          "published_at": "2024-10-03T13:59:15Z",
-          "url": "https://www.youtube.com/watch?v=VD6xJq8NguY"
         }
       ]
     },
@@ -3786,6 +3786,20 @@
       "name": "agadmator's Chess Channel",
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "nhHgLmFXEAY",
+          "title": "\"Most Likely the Match is Over at This Point\"",
+          "thumbnail": "https://i.ytimg.com/vi/nhHgLmFXEAY/mqdefault.jpg",
+          "published_at": "2026-12-01T14:51:37Z",
+          "url": "https://www.youtube.com/watch?v=nhHgLmFXEAY"
+        },
+        {
+          "id": "x3uSyijK48U",
+          "title": "Crouching Tiger, Hidden Dragon | Gukesh vs Javokhir Sindarov | FIDE World Championship 2026 | GAME 6",
+          "thumbnail": "https://i.ytimg.com/vi/x3uSyijK48U/mqdefault.jpg",
+          "published_at": "2026-11-30T18:21:33Z",
+          "url": "https://www.youtube.com/watch?v=x3uSyijK48U"
+        },
         {
           "id": "xYT0QvOvHNI",
           "title": "Javokhir Sindarov vs Gukesh D || FIDE World Championship 2026 || GAME 5",
@@ -4121,20 +4135,6 @@
           "thumbnail": "https://i.ytimg.com/vi/-rQrQDwpkf4/mqdefault.jpg",
           "published_at": "2026-10-31T08:00:32Z",
           "url": "https://www.youtube.com/watch?v=-rQrQDwpkf4"
-        },
-        {
-          "id": "05G2FFCIF90",
-          "title": "HE IS READY! || Javokhir Sindarov VS Fabiano Caruana & Hikaru Nakamura || Clutch Chess 2026",
-          "thumbnail": "https://i.ytimg.com/vi/05G2FFCIF90/mqdefault.jpg",
-          "published_at": "2026-10-30T11:30:48Z",
-          "url": "https://www.youtube.com/watch?v=05G2FFCIF90"
-        },
-        {
-          "id": "7OtApaZFaOI",
-          "title": "We Are Here For the Games || Pragg vs Fabi and Hikaru || Clutch Chess 2026",
-          "thumbnail": "https://i.ytimg.com/vi/7OtApaZFaOI/mqdefault.jpg",
-          "published_at": "2026-10-29T14:30:25Z",
-          "url": "https://www.youtube.com/watch?v=7OtApaZFaOI"
         }
       ]
     },
@@ -4501,6 +4501,13 @@
       "thumbnail": "https://yt3.ggpht.com/LFpn27KHrUL3n0iCnEpHQrTSjN0TaCkt8_snLT7IdfvFu_OWLfJCu1jdefNoxwhlysdwEz2w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "Z6ks3AYlYZA",
+          "title": "Exposing Pathetic Logic of Yuvraj Rajhans | Brutal Response | Vegan Debate",
+          "thumbnail": "https://i.ytimg.com/vi/Z6ks3AYlYZA/mqdefault.jpg",
+          "published_at": "2026-12-01T13:45:19Z",
+          "url": "https://www.youtube.com/watch?v=Z6ks3AYlYZA"
+        },
+        {
           "id": "2A8aYl-Trfs",
           "title": "Most dangerous Thought | Essay by Peter Singer",
           "thumbnail": "https://i.ytimg.com/vi/2A8aYl-Trfs/mqdefault.jpg",
@@ -4842,13 +4849,6 @@
           "thumbnail": "https://i.ytimg.com/vi/8OdgOAXFu_I/mqdefault.jpg",
           "published_at": "2024-10-05T04:45:00Z",
           "url": "https://www.youtube.com/watch?v=8OdgOAXFu_I"
-        },
-        {
-          "id": "QkGdE8N5JhY",
-          "title": "Best Dog Food Ever | Backed by Science | Curry n Pepper | Ethical Leaders Podcast",
-          "thumbnail": "https://i.ytimg.com/vi/QkGdE8N5JhY/mqdefault.jpg",
-          "published_at": "2024-09-28T04:45:01Z",
-          "url": "https://www.youtube.com/watch?v=QkGdE8N5JhY"
         }
       ]
     },
