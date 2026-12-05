@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-04T05:38:21.851955+00:00",
+  "last_updated": "2026-12-05T13:54:35.183912+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -1863,7 +1863,7 @@
       "videos": [
         {
           "id": "HU1a4raE8JI",
-          "title": "Drinkable Deep Sea Water: 18 Months Later",
+          "title": "How We Can Desalinate 260,000 Gallons A Day",
           "thumbnail": "https://i.ytimg.com/vi/HU1a4raE8JI/mqdefault.jpg",
           "published_at": "2026-12-01T13:16:48Z",
           "url": "https://www.youtube.com/watch?v=HU1a4raE8JI"
@@ -2220,7 +2220,7 @@
       "videos": [
         {
           "id": "wk5-sAQbzEQ",
-          "title": "Anton Chekhov - \u0936\u0930\u094d\u0924 (The Bet) | Philosophical Short Story",
+          "title": "Anton Chekhov - The Bet | Philosophical Short Story in Hindi",
           "thumbnail": "https://i.ytimg.com/vi/wk5-sAQbzEQ/mqdefault.jpg",
           "published_at": "2026-09-21T13:16:00Z",
           "url": "https://www.youtube.com/watch?v=wk5-sAQbzEQ"
@@ -2241,7 +2241,7 @@
       "videos": [
         {
           "id": "o4ZJ_4yjx_A",
-          "title": "The plane WAS working just fine! | PIA 8303",
+          "title": "Did they do anything RIGHT?? | PIA 8303",
           "thumbnail": "https://i.ytimg.com/vi/o4ZJ_4yjx_A/mqdefault.jpg",
           "published_at": "2026-12-01T00:11:25Z",
           "url": "https://www.youtube.com/watch?v=o4ZJ_4yjx_A"
@@ -3787,6 +3787,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "RMTq1U8R0tY",
+          "title": "Javokhir Sindarov vs Gukesh D || FIDE Chess World Championship 2026 || GAME 9",
+          "thumbnail": "https://i.ytimg.com/vi/RMTq1U8R0tY/mqdefault.jpg",
+          "published_at": "2026-12-04T18:59:13Z",
+          "url": "https://www.youtube.com/watch?v=RMTq1U8R0tY"
+        },
+        {
           "id": "zec8_Z4f_mU",
           "title": "Gukesh D vs Javokhir Sindarov || FIDE Chess World Championship 2026 || GAME 8",
           "thumbnail": "https://i.ytimg.com/vi/zec8_Z4f_mU/mqdefault.jpg",
@@ -4128,13 +4135,6 @@
           "thumbnail": "https://i.ytimg.com/vi/QFptOBwLYjM/mqdefault.jpg",
           "published_at": "2026-11-02T14:10:13Z",
           "url": "https://www.youtube.com/watch?v=QFptOBwLYjM"
-        },
-        {
-          "id": "1eZXKF1l1SA",
-          "title": "The Greatest Chess Game You've Never Seen || Euwe vs Tal || Radio game (1960)",
-          "thumbnail": "https://i.ytimg.com/vi/1eZXKF1l1SA/mqdefault.jpg",
-          "published_at": "2026-11-01T16:54:24Z",
-          "url": "https://www.youtube.com/watch?v=1eZXKF1l1SA"
         }
       ]
     },
@@ -4143,6 +4143,13 @@
       "name": "Mic the Vegan",
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k_eJ2sYoc86uTL0JmbV1e1Zf9Ax1LLe5gXb7yfCTALGJI=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "wc4Czmv9WaU",
+          "title": "New AI Chatbot Nora Says She Would Eat Dogs",
+          "thumbnail": "https://i.ytimg.com/vi/wc4Czmv9WaU/mqdefault.jpg",
+          "published_at": "2026-12-04T23:52:54Z",
+          "url": "https://www.youtube.com/watch?v=wc4Czmv9WaU"
+        },
         {
           "id": "x7ra8GrZCQA",
           "title": "Potato Health Hack Video Goes Viral. Here's the Science",
@@ -4485,13 +4492,6 @@
           "thumbnail": "https://i.ytimg.com/vi/j6fGnHwIbWY/mqdefault.jpg",
           "published_at": "2026-01-10T00:02:03Z",
           "url": "https://www.youtube.com/watch?v=j6fGnHwIbWY"
-        },
-        {
-          "id": "rTWmj-sjpYA",
-          "title": "Position Paper on Vegetarian Diets Gets \"Correction\"",
-          "thumbnail": "https://i.ytimg.com/vi/rTWmj-sjpYA/mqdefault.jpg",
-          "published_at": "2026-01-03T23:36:22Z",
-          "url": "https://www.youtube.com/watch?v=rTWmj-sjpYA"
         }
       ]
     },
@@ -4922,7 +4922,7 @@
         },
         {
           "id": "5Zhim-mHzZI",
-          "title": "The big problem with lie detectors",
+          "title": "The big problem with \"lie detectors\"",
           "thumbnail": "https://i.ytimg.com/vi/5Zhim-mHzZI/mqdefault.jpg",
           "published_at": "2026-02-05T15:28:46Z",
           "url": "https://www.youtube.com/watch?v=5Zhim-mHzZI"
