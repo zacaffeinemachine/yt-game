@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10T20:24:33.337053+00:00",
+  "last_updated": "2026-12-11T21:31:34.753308+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -3780,6 +3780,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "lStL4y88mYs",
+          "title": "Javokhir Sindarov - World Chess Champion",
+          "thumbnail": "https://i.ytimg.com/vi/lStL4y88mYs/mqdefault.jpg",
+          "published_at": "2026-12-11T10:58:05Z",
+          "url": "https://www.youtube.com/watch?v=lStL4y88mYs"
+        },
+        {
           "id": "tde3zEMgKP8",
           "title": "PERFECTION! || Javokhir Sindarov vs Gukesh || FIDE Chess World Championship 2026 | GAME 13",
           "thumbnail": "https://i.ytimg.com/vi/tde3zEMgKP8/mqdefault.jpg",
@@ -4121,13 +4128,6 @@
           "thumbnail": "https://i.ytimg.com/vi/OZs-hjFr4lI/mqdefault.jpg",
           "published_at": "2026-11-08T18:20:27Z",
           "url": "https://www.youtube.com/watch?v=OZs-hjFr4lI"
-        },
-        {
-          "id": "0GyfgO6FFfQ",
-          "title": "Never Show Your Opponents How You Will Checkmate Them! || Hikaru vs Magnus || 30T 2026",
-          "thumbnail": "https://i.ytimg.com/vi/0GyfgO6FFfQ/mqdefault.jpg",
-          "published_at": "2026-11-06T12:38:13Z",
-          "url": "https://www.youtube.com/watch?v=0GyfgO6FFfQ"
         }
       ]
     },
@@ -5439,6 +5439,13 @@
       "thumbnail": "https://yt3.ggpht.com/J-mQZ7gIHpil3l78nqzKNPSYqeU9fkzg8xxeQP0WVEKxEG8-puK1Hf-sJURo-lKtK8ykLPekaAE=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "qOJCdiibdH8",
+          "title": "The Psychology of Eating Animals",
+          "thumbnail": "https://i.ytimg.com/vi/qOJCdiibdH8/mqdefault.jpg",
+          "published_at": "2026-12-11T19:23:36Z",
+          "url": "https://www.youtube.com/watch?v=qOJCdiibdH8"
+        },
+        {
           "id": "GymRj4VldXc",
           "title": "Two Vegans Debate God, Religion, and the Value of Life",
           "thumbnail": "https://i.ytimg.com/vi/GymRj4VldXc/mqdefault.jpg",
@@ -5780,13 +5787,6 @@
           "thumbnail": "https://i.ytimg.com/vi/anDjaEdrHMc/mqdefault.jpg",
           "published_at": "2024-08-16T18:04:25Z",
           "url": "https://www.youtube.com/watch?v=anDjaEdrHMc"
-        },
-        {
-          "id": "3JyLHHFmg98",
-          "title": "Ben Shapiro\u2019s views on veganism are an absolute mess",
-          "thumbnail": "https://i.ytimg.com/vi/3JyLHHFmg98/mqdefault.jpg",
-          "published_at": "2024-07-30T17:00:20Z",
-          "url": "https://www.youtube.com/watch?v=3JyLHHFmg98"
         }
       ]
     }
