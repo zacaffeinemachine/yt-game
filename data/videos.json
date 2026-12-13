@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-12T20:15:20.164975+00:00",
+  "last_updated": "2026-12-13T19:35:59.839668+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -2220,7 +2220,7 @@
       "videos": [
         {
           "id": "b6BJvKJXr8g",
-          "title": "Bertrand Russel discusses Philosophy (Hindi Dubbed)",
+          "title": "Bertrand Russel on Philosophy (Hindi Dubbed) Interview",
           "thumbnail": "https://i.ytimg.com/vi/b6BJvKJXr8g/mqdefault.jpg",
           "published_at": "2026-12-09T17:56:23Z",
           "url": "https://www.youtube.com/watch?v=b6BJvKJXr8g"
@@ -3780,6 +3780,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "EDzGuQaulxM",
+          "title": "The Signs Were Always There || Javokhir vs Hikaru",
+          "thumbnail": "https://i.ytimg.com/vi/EDzGuQaulxM/mqdefault.jpg",
+          "published_at": "2026-12-13T15:36:42Z",
+          "url": "https://www.youtube.com/watch?v=EDzGuQaulxM"
+        },
+        {
           "id": "isHEIgK1jYI",
           "title": "Uzbekistan Wins Everywhere! || Nodirbek Abdusattorov vs Andy Woodward || London Chess Classic 2026",
           "thumbnail": "https://i.ytimg.com/vi/isHEIgK1jYI/mqdefault.jpg",
@@ -4121,13 +4128,6 @@
           "thumbnail": "https://i.ytimg.com/vi/kQjqrPAz0CU/mqdefault.jpg",
           "published_at": "2026-11-09T14:35:11Z",
           "url": "https://www.youtube.com/watch?v=kQjqrPAz0CU"
-        },
-        {
-          "id": "vXrVAaTCxWw",
-          "title": "\"Can you please play the Caro-Kann?\" || Volen Dyulgerov vs Magnus Carlsen || 2026",
-          "thumbnail": "https://i.ytimg.com/vi/vXrVAaTCxWw/mqdefault.jpg",
-          "published_at": "2026-11-09T11:29:11Z",
-          "url": "https://www.youtube.com/watch?v=vXrVAaTCxWw"
         }
       ]
     },
