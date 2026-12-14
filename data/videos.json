@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13T19:35:59.839668+00:00",
+  "last_updated": "2026-12-14T21:48:05.572919+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -421,7 +421,7 @@
         },
         {
           "id": "J1WoNuemKOg",
-          "title": "We sent a camera to space to film the solar eclipse",
+          "title": "This is what a total solar eclipse looks like from space",
           "thumbnail": "https://i.ytimg.com/vi/J1WoNuemKOg/mqdefault.jpg",
           "published_at": "2026-08-17T14:30:16Z",
           "url": "https://www.youtube.com/watch?v=J1WoNuemKOg"
@@ -3780,6 +3780,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "2-7qShS5CE8",
+          "title": "What is Opposite of Risk-Free? || Javokhir vs Hikaru",
+          "thumbnail": "https://i.ytimg.com/vi/2-7qShS5CE8/mqdefault.jpg",
+          "published_at": "2026-12-14T13:50:28Z",
+          "url": "https://www.youtube.com/watch?v=2-7qShS5CE8"
+        },
+        {
           "id": "EDzGuQaulxM",
           "title": "The Signs Were Always There || Javokhir vs Hikaru",
           "thumbnail": "https://i.ytimg.com/vi/EDzGuQaulxM/mqdefault.jpg",
@@ -4121,13 +4128,6 @@
           "thumbnail": "https://i.ytimg.com/vi/thU9tud6zlE/mqdefault.jpg",
           "published_at": "2026-11-09T19:26:02Z",
           "url": "https://www.youtube.com/watch?v=thU9tud6zlE"
-        },
-        {
-          "id": "kQjqrPAz0CU",
-          "title": "The Brilliance You Will Never Understand || Anand vs Topalov || World Championship Match (2010) G2",
-          "thumbnail": "https://i.ytimg.com/vi/kQjqrPAz0CU/mqdefault.jpg",
-          "published_at": "2026-11-09T14:35:11Z",
-          "url": "https://www.youtube.com/watch?v=kQjqrPAz0CU"
         }
       ]
     },
@@ -5069,7 +5069,7 @@
         },
         {
           "id": "EJXG-5mZfJM",
-          "title": "Dog vision, explained",
+          "title": "How we know what dogs see",
           "thumbnail": "https://i.ytimg.com/vi/EJXG-5mZfJM/mqdefault.jpg",
           "published_at": "2024-05-30T12:00:25Z",
           "url": "https://www.youtube.com/watch?v=EJXG-5mZfJM"
