@@ -1,11 +1,18 @@
 {
-  "last_updated": "2026-12-16T15:41:50.293453+00:00",
+  "last_updated": "2026-12-17T11:19:17.227641+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
       "name": "3Blue1Brown",
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nFzZFPLxPZRHcE3SSwzdrbuWqfoWYwLAu0_2iO6blQYAU=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "j2OwxOGwadU",
+          "title": "This solution defies* expectations",
+          "thumbnail": "https://i.ytimg.com/vi/j2OwxOGwadU/mqdefault.jpg",
+          "published_at": "2026-12-16T22:51:55Z",
+          "url": "https://www.youtube.com/watch?v=j2OwxOGwadU"
+        },
         {
           "id": "zqzk43bSdDI",
           "title": "We've been asking: \u201cWhat if AI solved the Riemann Hypothesis?\u201d",
@@ -348,13 +355,6 @@
           "thumbnail": "https://i.ytimg.com/vi/v68zYyaEmEA/mqdefault.jpg",
           "published_at": "2022-02-06T13:28:52Z",
           "url": "https://www.youtube.com/watch?v=v68zYyaEmEA"
-        },
-        {
-          "id": "ltLUadnCyi0",
-          "title": "A tale of two problem solvers | Average cube shadow area",
-          "thumbnail": "https://i.ytimg.com/vi/ltLUadnCyi0/mqdefault.jpg",
-          "published_at": "2021-12-20T15:02:30Z",
-          "url": "https://www.youtube.com/watch?v=ltLUadnCyi0"
         }
       ]
     },
@@ -2947,6 +2947,13 @@
       "thumbnail": "https://yt3.ggpht.com/7Pztg8I_KJBkX9XhWnQRQNmulnqCI6KEkSpWX5qYuzZiSoDv4QT7MiEu4XcCQQNBPcrUX1ko=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "qH-tc49m_hY",
+          "title": "The Craziest Scandal in Math Right Now",
+          "thumbnail": "https://i.ytimg.com/vi/qH-tc49m_hY/mqdefault.jpg",
+          "published_at": "2026-12-16T23:07:24Z",
+          "url": "https://www.youtube.com/watch?v=qH-tc49m_hY"
+        },
+        {
           "id": "03PJMQ5b2PE",
           "title": "The Jewel Thieves Who Outsmarted the World",
           "thumbnail": "https://i.ytimg.com/vi/03PJMQ5b2PE/mqdefault.jpg",
@@ -3288,13 +3295,6 @@
           "thumbnail": "https://i.ytimg.com/vi/78vWO2SCfEk/mqdefault.jpg",
           "published_at": "2025-12-23T15:00:13Z",
           "url": "https://www.youtube.com/watch?v=78vWO2SCfEk"
-        },
-        {
-          "id": "LAPcW7OAv98",
-          "title": "We Investigated China's Secret Highway",
-          "thumbnail": "https://i.ytimg.com/vi/LAPcW7OAv98/mqdefault.jpg",
-          "published_at": "2025-12-14T17:00:35Z",
-          "url": "https://www.youtube.com/watch?v=LAPcW7OAv98"
         }
       ]
     },
@@ -3780,6 +3780,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "hSDdUhWzMRQ",
+          "title": "On The Board!! || Javokhir vs Favi || Speed Chess Championship 2026",
+          "thumbnail": "https://i.ytimg.com/vi/hSDdUhWzMRQ/mqdefault.jpg",
+          "published_at": "2026-12-17T11:13:51Z",
+          "url": "https://www.youtube.com/watch?v=hSDdUhWzMRQ"
+        },
+        {
           "id": "AllWWwExd4s",
           "title": "Magnus Starts With a3 - Sindarov Finishes With a1",
           "thumbnail": "https://i.ytimg.com/vi/AllWWwExd4s/mqdefault.jpg",
@@ -4121,13 +4128,6 @@
           "thumbnail": "https://i.ytimg.com/vi/JWfgot0d7lc/mqdefault.jpg",
           "published_at": "2026-11-11T20:54:55Z",
           "url": "https://www.youtube.com/watch?v=JWfgot0d7lc"
-        },
-        {
-          "id": "tSBCO0gcZGY",
-          "title": "Every Game is Revenge! || Duda vs MC || Total Chess World Championship Tour Pilot 2026",
-          "thumbnail": "https://i.ytimg.com/vi/tSBCO0gcZGY/mqdefault.jpg",
-          "published_at": "2026-11-10T18:14:50Z",
-          "url": "https://www.youtube.com/watch?v=tSBCO0gcZGY"
         }
       ]
     },
