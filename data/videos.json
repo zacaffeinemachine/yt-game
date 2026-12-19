@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18T10:51:54.124483+00:00",
+  "last_updated": "2026-12-19T10:23:09.713889+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -3787,6 +3787,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "rcQA8LOY7OU",
+          "title": "\"I Think that's Completely Made up\" || Magnus vs Sina || Speed Chess Championship 2026",
+          "thumbnail": "https://i.ytimg.com/vi/rcQA8LOY7OU/mqdefault.jpg",
+          "published_at": "2026-12-18T12:58:54Z",
+          "url": "https://www.youtube.com/watch?v=rcQA8LOY7OU"
+        },
+        {
           "id": "hSDdUhWzMRQ",
           "title": "On The Board!! || Javokhir vs Fabi || Speed Chess Championship 2026",
           "thumbnail": "https://i.ytimg.com/vi/hSDdUhWzMRQ/mqdefault.jpg",
@@ -4128,13 +4135,6 @@
           "thumbnail": "https://i.ytimg.com/vi/tY0unrMmY8o/mqdefault.jpg",
           "published_at": "2026-11-12T12:23:08Z",
           "url": "https://www.youtube.com/watch?v=tY0unrMmY8o"
-        },
-        {
-          "id": "JWfgot0d7lc",
-          "title": "One Day You Give Your Opponent a Lesson... || Levon vs Jorden || Total Chess World Championship 2026",
-          "thumbnail": "https://i.ytimg.com/vi/JWfgot0d7lc/mqdefault.jpg",
-          "published_at": "2026-11-11T20:54:55Z",
-          "url": "https://www.youtube.com/watch?v=JWfgot0d7lc"
         }
       ]
     },
@@ -4143,6 +4143,13 @@
       "name": "Mic the Vegan",
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_k_eJ2sYoc86uTL0JmbV1e1Zf9Ax1LLe5gXb7yfCTALGJI=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
+        {
+          "id": "kiqSAKIN5oU",
+          "title": "New Vegan Studies: EPA to DHA Conversion, Muscle Protein Showdown, Fibromyalgia, & More",
+          "thumbnail": "https://i.ytimg.com/vi/kiqSAKIN5oU/mqdefault.jpg",
+          "published_at": "2026-12-19T00:44:10Z",
+          "url": "https://www.youtube.com/watch?v=kiqSAKIN5oU"
+        },
         {
           "id": "Nk9eEne_-Fo",
           "title": "Vegan Mexico City: Wild Food and Ancient Vegan Aliens?!",
@@ -4485,13 +4492,6 @@
           "thumbnail": "https://i.ytimg.com/vi/Zh2OU7_Z7dg/mqdefault.jpg",
           "published_at": "2026-01-23T22:35:37Z",
           "url": "https://www.youtube.com/watch?v=Zh2OU7_Z7dg"
-        },
-        {
-          "id": "dvSvbe3QKJU",
-          "title": "Talon Fitness Rates Diets, Vegan Gets 2 Stars for What?!",
-          "thumbnail": "https://i.ytimg.com/vi/dvSvbe3QKJU/mqdefault.jpg",
-          "published_at": "2026-01-17T00:51:23Z",
-          "url": "https://www.youtube.com/watch?v=dvSvbe3QKJU"
         }
       ]
     },
