@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28T13:46:12.205997+00:00",
+  "last_updated": "2026-12-29T13:11:35.273024+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -3787,6 +3787,27 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "j7ZJQ5Az98o",
+          "title": "Forget the Numbers! || Magnus vs Schneider || FIDE World Blitz Championship 2026",
+          "thumbnail": "https://i.ytimg.com/vi/j7ZJQ5Az98o/mqdefault.jpg",
+          "published_at": "2026-12-29T12:16:11Z",
+          "url": "https://www.youtube.com/watch?v=j7ZJQ5Az98o"
+        },
+        {
+          "id": "siszTkJn4Hc",
+          "title": "World Rapid Champion 2026!! || Pranav vs Praggnanandhaa || FIDE Rapid Championship 2026",
+          "thumbnail": "https://i.ytimg.com/vi/siszTkJn4Hc/mqdefault.jpg",
+          "published_at": "2026-12-28T17:07:28Z",
+          "url": "https://www.youtube.com/watch?v=siszTkJn4Hc"
+        },
+        {
+          "id": "cKBmfuJ53Rc",
+          "title": "Chaos is MY THING! || Ahmad vs Praggnanandhaa || FIDE World Rapid Championships 2026",
+          "thumbnail": "https://i.ytimg.com/vi/cKBmfuJ53Rc/mqdefault.jpg",
+          "published_at": "2026-12-28T14:24:54Z",
+          "url": "https://www.youtube.com/watch?v=cKBmfuJ53Rc"
+        },
+        {
           "id": "2TYxN0PXc8g",
           "title": "The Omega IM || Erigaisi vs Ahmad || FIDE World Rapid Championsh 2026",
           "thumbnail": "https://i.ytimg.com/vi/2TYxN0PXc8g/mqdefault.jpg",
@@ -4114,27 +4135,6 @@
           "thumbnail": "https://i.ytimg.com/vi/EMCJTFYmFtQ/mqdefault.jpg",
           "published_at": "2026-11-19T20:34:55Z",
           "url": "https://www.youtube.com/watch?v=EMCJTFYmFtQ"
-        },
-        {
-          "id": "nKh7ehUNj8w",
-          "title": "Unstoppable! || Anish vs MVL || Total Chess World Championship SF 2026",
-          "thumbnail": "https://i.ytimg.com/vi/nKh7ehUNj8w/mqdefault.jpg",
-          "published_at": "2026-11-19T10:37:17Z",
-          "url": "https://www.youtube.com/watch?v=nKh7ehUNj8w"
-        },
-        {
-          "id": "v3oALh3cuTQ",
-          "title": "This Event Has it ALL || Fabi vs Alireza || Total Chess World Championship SF 2026",
-          "thumbnail": "https://i.ytimg.com/vi/v3oALh3cuTQ/mqdefault.jpg",
-          "published_at": "2026-11-18T20:51:42Z",
-          "url": "https://www.youtube.com/watch?v=v3oALh3cuTQ"
-        },
-        {
-          "id": "MuIocd3RzLc",
-          "title": "Classical is King! || Anish vs MVL || Total Chess World Championship SF 2026",
-          "thumbnail": "https://i.ytimg.com/vi/MuIocd3RzLc/mqdefault.jpg",
-          "published_at": "2026-11-18T13:53:16Z",
-          "url": "https://www.youtube.com/watch?v=MuIocd3RzLc"
         }
       ]
     },
