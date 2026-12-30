@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29T13:11:35.273024+00:00",
+  "last_updated": "2026-12-30T12:24:09.853368+00:00",
   "channels": [
     {
       "id": "UCYO_jab_esuFRV4b17AJtAw",
@@ -3787,6 +3787,13 @@
       "thumbnail": "https://yt3.ggpht.com/ytc/AIdro_nu8s0QqnZsbo5bqcCxd7IkKfyacCgItwcLgLyUpPfCR1w=s88-c-k-c0x00ffffff-no-rj",
       "videos": [
         {
+          "id": "_2JFQ9meqgs",
+          "title": "Inseparable! || Magnus vs Hans || FIDE World Blitz Championship 2026",
+          "thumbnail": "https://i.ytimg.com/vi/_2JFQ9meqgs/mqdefault.jpg",
+          "published_at": "2026-12-29T17:48:53Z",
+          "url": "https://www.youtube.com/watch?v=_2JFQ9meqgs"
+        },
+        {
           "id": "j7ZJQ5Az98o",
           "title": "Forget the Numbers! || Magnus vs Schneider || FIDE World Blitz Championship 2026",
           "thumbnail": "https://i.ytimg.com/vi/j7ZJQ5Az98o/mqdefault.jpg",
@@ -4128,13 +4135,6 @@
           "thumbnail": "https://i.ytimg.com/vi/QgRgc_hkB8k/mqdefault.jpg",
           "published_at": "2026-11-20T10:29:52Z",
           "url": "https://www.youtube.com/watch?v=QgRgc_hkB8k"
-        },
-        {
-          "id": "EMCJTFYmFtQ",
-          "title": "EVERYTHING on the Line || Magnus Carlsen vs Vladislav Artemiev | Total Chess World Championship 2026",
-          "thumbnail": "https://i.ytimg.com/vi/EMCJTFYmFtQ/mqdefault.jpg",
-          "published_at": "2026-11-19T20:34:55Z",
-          "url": "https://www.youtube.com/watch?v=EMCJTFYmFtQ"
         }
       ]
     },
